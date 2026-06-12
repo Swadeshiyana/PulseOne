@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "810522209845",
+    "project_id": "pulseone-8ab6d",
+    "storage_bucket": "pulseone-8ab6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810522209845:android:ed5bb38892c15706108b7c",
+        "android_client_info": {
+          "package_name": "com.pulseone.pulse_one"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "810522209845-2q5hdg0djj0g4o128anliojiokp1uh1t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pulseone.pulse_one",
+            "certificate_hash": "9a606a5adc724bf70f685903f7784bf87617c915"
+          }
+        },
+        {
+          "client_id": "810522209845-ra2g87tr2ss6gfpcndreo3u60fahmh32.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhF02sesS7YXyKWY8_x_X_BchjWt3sKnk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "810522209845-ra2g87tr2ss6gfpcndreo3u60fahmh32.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
